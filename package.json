@@ -113,5 +113,10 @@
     "stylelint-config-standard": "^18.3.0",
     "url-loader": "^1.1.1",
     "webpack-bundle-analyzer": "^3.4.1"
+  },
+  "overrides": {
+    "tar": "^8.0.0",
+    "websocket-driver": "^0.8.2",
+    "fsevents": "^2.3.3"
   }
 }
